@@ -1,0 +1,60 @@
+{
+  "cross_validation": {
+    "Dummy (most frequent)": {
+      "accuracy": 0.8737912482694565,
+      "spam_precision": 0.0,
+      "spam_recall": 0.0,
+      "spam_f1": 0.0,
+      "accuracy_std": 0.0006226714352392453,
+      "spam_precision_std": 0.0,
+      "spam_recall_std": 0.0,
+      "spam_f1_std": 0.0
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9310937034505722,
+      "spam_precision": 1.0,
+      "spam_recall": 0.45397435897435895,
+      "spam_f1": 0.6232630313345131,
+      "accuracy_std": 0.0059104965182590966,
+      "spam_precision_std": 0.0,
+      "spam_recall_std": 0.04756167295880378,
+      "spam_f1_std": 0.04574902000844465
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9509182833009131,
+      "spam_precision": 0.9939964157706094,
+      "spam_recall": 0.6147985347985347,
+      "spam_f1": 0.759065561128088,
+      "accuracy_std": 0.004578683979534489,
+      "spam_precision_std": 0.008258810419071312,
+      "spam_recall_std": 0.03960231512154589,
+      "spam_f1_std": 0.02908046316346347
+    }
+  },
+  "holdout_evaluation": {
+    "selected_model": "Logistic Regression",
+    "selection_rule": "Highest mean 5-fold spam F1 on the training partition; ties are broken by spam recall, then spam precision.",
+    "train_set_size": 4136,
+    "test_set_size": 1035,
+    "accuracy": 0.9565217391304348,
+    "spam_precision": 1.0,
+    "spam_recall": 0.6564885496183206,
+    "spam_f1": 0.7926267281105991,
+    "confusion_matrix": {
+      "rows_true_ham_spam_columns_predicted_ham_spam": [
+        [
+          904,
+          0
+        ],
+        [
+          45,
+          86
+        ]
+      ],
+      "true_ham_predicted_ham": 904,
+      "false_positives_ham_blocked": 0,
+      "false_negatives_spam_allowed": 45,
+      "true_spam_predicted_spam": 86
+    }
+  }
+}

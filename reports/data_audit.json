@@ -1,0 +1,55 @@
+{
+  "records_loaded": 5574,
+  "label_mapping": {
+    "ham": 0,
+    "spam": 1
+  },
+  "raw_label_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "raw_class_balance": {
+    "ham_percent": 86.59849300322928,
+    "spam_percent": 13.40150699677072,
+    "majority_to_minority_ratio": 6.461847389558233,
+    "balanced": false
+  },
+  "empty_messages_dropped": 0,
+  "nonempty_records": 5574,
+  "unique_nonempty_texts": 5171,
+  "duplicate_records_removed": 403,
+  "same_label_duplicate_groups": 281,
+  "conflicting_duplicate_text_groups_dropped": 0,
+  "clean_records": 5171,
+  "clean_label_counts": {
+    "ham": 4518,
+    "spam": 653
+  },
+  "clean_class_balance": {
+    "ham_percent": 87.37188164765035,
+    "spam_percent": 12.628118352349642,
+    "majority_to_minority_ratio": 6.918836140888208,
+    "balanced": false
+  },
+  "duplicate_policy": "Remove whitespace-only messages. Before splitting, collapse case-sensitive exact duplicate texts with a single label to one record; discard any text whose duplicate records have conflicting labels. No text can occur in both train and test.",
+  "exploratory_data_analysis": {
+    "class_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "message_length_characters": {
+      "overall": {
+        "mean": 80.47829207032652,
+        "median": 62.0
+      },
+      "ham": {
+        "mean": 71.47192873420344,
+        "median": 52.0
+      },
+      "spam": {
+        "mean": 138.6760374832664,
+        "median": 149.0
+      }
+    }
+  }
+}
